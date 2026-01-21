@@ -1,34 +1,46 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Gas Fee Estimator Simulator</title>
+  <title>Gas Fee Simulator</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <h1>Crypto Gas Fee Estimator</h1>
+  <h1>Blockchain Gas Fee Simulator</h1>
 
-  <label>Network Congestion:</label>
+  <p class="explanation">
+    This simulator models how transaction fees are calculated in modern blockchains.
+    Total fee depends on transaction complexity (gas units) and network demand (gas price).
+  </p>
+
+  <h3>1. Transaction Type</h3>
+  <select id="txType">
+    <option value="21000">Simple Transfer</option>
+    <option value="50000">Token Transfer</option>
+    <option value="120000">Smart Contract Interaction</option>
+  </select>
+
+  <h3>2. Network Congestion</h3>
   <select id="congestion">
+    <option value="10">Low</option>
+    <option value="30">Medium</option>
+    <option value="60">High</option>
+  </select>
+
+  <h3>3. Priority Fee (Validator Tip)</h3>
+  <select id="priority">
     <option value="1">Low</option>
     <option value="2">Medium</option>
     <option value="3">High</option>
   </select>
 
   <br><br>
-
-  <label>Transaction Speed:</label>
-  <select id="speed">
-    <option value="1">Slow</option>
-    <option value="2">Normal</option>
-    <option value="3">Fast</option>
-  </select>
-
-  <br><br>
-
   <button onclick="calculateFee()">Estimate Gas Fee</button>
 
-  <h2 id="result"></h2>
+  <div id="output">
+    <h2 id="result"></h2>
+    <p id="severity"></p>
+  </div>
 
   <script src="script.js"></script>
 </body>

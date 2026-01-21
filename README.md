@@ -1,25 +1,32 @@
-# Gas Fee Estimator Simulator
+# Blockchain Gas Fee Simulator
 
-## What this project does
-This project simulates how gas fees work in blockchain networks.
-It shows how network congestion and transaction speed affect the final fee.
+## Purpose
+This project simulates how transaction fees are calculated in modern blockchains
+using gas units and dynamic gas pricing.
 
-## Why gas fees exist
-Blockchains have limited block space.
-When many users send transactions, they compete by paying higher fees.
+## Fee Model Used
+Total Fee = Gas Units × Gas Price
 
-## How this simulator works
-- User selects network congestion
-- User selects transaction speed
-- Simulator calculates estimated gas fee
+Where:
+- Gas Units represent transaction complexity
+- Gas Price = Base Fee (network demand) + Priority Fee (validator incentive)
 
-## Why this matters for real blockchains
-This demonstrates:
-- Fee markets
-- Network congestion
-- Priority-based transaction inclusion
+## What This Demonstrates
+- Network congestion effects
+- Transaction complexity costs
+- Priority-based block inclusion
+- Fee market behavior
 
-## Future improvements
-- Real-time data
-- Visual charts
-- Layer 2 comparison
+## What This Simulator Does Not Model
+- MEV strategies
+- Validator ordering algorithms
+- Block size variation
+
+## Why This Matters
+Gas fees are an economic coordination mechanism.
+Understanding them is essential for building usable blockchain applications.
+
+## Future Extensions
+- Layer 1 vs Layer 2 comparison
+- Real-time reference data
+- Visual fee history charts
