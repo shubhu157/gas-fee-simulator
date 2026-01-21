@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gas Fee Estimator Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Crypto Gas Fee Estimator</h1>
+
+  <label>Network Congestion:</label>
+  <select id="congestion">
+    <option value="1">Low</option>
+    <option value="2">Medium</option>
+    <option value="3">High</option>
+  </select>
+
+  <br><br>
+
+  <label>Transaction Speed:</label>
+  <select id="speed">
+    <option value="1">Slow</option>
+    <option value="2">Normal</option>
+    <option value="3">Fast</option>
+  </select>
+
+  <br><br>
+
+  <button onclick="calculateFee()">Estimate Gas Fee</button>
+
+  <h2 id="result"></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
